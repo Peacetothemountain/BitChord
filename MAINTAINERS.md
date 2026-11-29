@@ -18,7 +18,7 @@ This list is automatically generated from GitHub repository contributor data.
 - [@kushagrasinghx](https://github.com/kushagrasinghx)
 - [@Galaxyyss](https://github.com/Galaxyyss)
 - [@Peacetothemountain](https://github.com/Peacetothemountain)
-- [@NeoTurcios](https://github.com/NeoTurcios)
+- [@HeyTurcios](https://github.com/HeyTurcios)
 - [@KabirSinghBhatia](https://github.com/KabirSinghBhatia)
 - [@MaverickRox](https://github.com/MaverickRox)
 - [@kmmiio99o](https://github.com/kmmiio99o)
